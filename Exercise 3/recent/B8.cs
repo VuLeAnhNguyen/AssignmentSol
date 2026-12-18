@@ -1,5 +1,4 @@
-﻿
-namespace Exercise_3
+﻿namespace Exercise_3.recent
 {
     internal class B8
     {
