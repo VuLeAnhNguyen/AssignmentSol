@@ -18,7 +18,7 @@ bằng chỉ số cũ.
 • Cộng thêm 8% Thuế Giá trị gia tăng (VAT).
 • In hóa đơn chi tiết gồm: Số kWh tiêu thụ, Tiền điện chưa thuế, Tiền thuế VAT và Tổng tiền phải thanh toán
 (làm tròn đến hàng đơn vị decimal). */
-    static void Main()
+    static void Run()
     {
         decimal oldElectricMeter;
         Console.Write("Old electric meter readings (kWh): ");
