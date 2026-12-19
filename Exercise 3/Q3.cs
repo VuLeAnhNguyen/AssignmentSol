@@ -32,7 +32,7 @@ Gợi ý lập trình: Bắt buộc dùng decimal cho tất cả các phép tín
         JPY,
         GBP
     }
-    static void Main()
+    static void Run()
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
 
