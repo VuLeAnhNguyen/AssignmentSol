@@ -30,7 +30,7 @@ Khuyên dùng: Cân nặng lý tưởng của bạn nên từ 52.21 kg đến 64
 Gợi ý lập trình: Chiều cao và cân nặng nên dùng double. Dùng Math.Round(bmi, 2) hoặc định dạng {bmi:F2} khi in
 ra màn hình.
     */
-    static void Main()
+    static void Run()
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.Write("Height(m): ");
