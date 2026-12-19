@@ -22,7 +22,7 @@ class Bai6
         Console.WriteLine();
 
         string? input = Console.ReadLine()?.Trim().ToLower();
-        string[] word = input?.Split()
+        string[] word = input?.Split();
 
 
     }
